@@ -22,3 +22,6 @@ jobs:
 
       - name: Build the solution
         run: dotnet build Exam.slnx --no-restore
+
+      - name: Run the tests
+        run: dotnet test Exam.slnx --no-build
